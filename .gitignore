@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+*.log
+.DS_Store
+.venv/
+venv/
+env/
+ENV/
+.env
+*.env
+.streamlit/
+artifacts/reports/*
+!artifacts/reports/.gitkeep
+artifacts/runs/*
+!artifacts/runs/.gitkeep
+.git/
